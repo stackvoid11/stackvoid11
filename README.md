@@ -1,4 +1,4 @@
-# Hey there, I'm Yevhenii 👋
+# Hey there, I'm Artur 👋
 
 **Full-Stack & Mobile Developer** with 6+ years of commercial experience building web apps, SaaS platforms, and cross-platform mobile solutions for clients across Europe and the US.
 
